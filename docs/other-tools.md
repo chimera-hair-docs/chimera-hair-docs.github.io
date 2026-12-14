@@ -1,6 +1,6 @@
 ---
 title: ほかのツールと使う
-description: Modular Avatar・マスク作成支援ツール・Tocoloと一緒に使うときの手順と注意点をまとめています。
+description: Modular Avatar・Avatar Optimizer・マスク作成支援ツール・Tocoloと一緒に使うときの手順と注意点をまとめています。
 sidebar_position: 5
 ---
 
@@ -14,11 +14,15 @@ sidebar_position: 5
 
 [Prefab出力](features/export.md#prefab出力)で出力した髪をアバターに追従させるときも、Modular Avatarを使います。Modular Avatarが入っていれば、Prefabに「MA Merge Armature」が自動で付きます。
 
-アバターに「MA Mesh Settings」があるときは、統合した髪にどちらの指定を使うかを、「メッシュ設定」の「設定モード」で選べます（[メッシュ統合](features/mesh-merge.md#設定モード)）。
+アバターに「MA Mesh Settings」があるときは、マテリアル統合がONの髪にどちらの指定を使うかを、「メッシュ設定」の「設定モード」で選べます（[マテリアル統合](features/mesh-merge.md#設定モード)）。
+
+## Avatar Optimizer
+
+[マテリアル統合](features/mesh-merge.md#メッシュの結合)をONにした髪は、アバターに「AAO Trace And Optimize」を付けておくと、アップロードのときに1つのメッシュにまとまります。付けていないと、メッシュとマテリアルスロットの数は減りません。
 
 ## マスク作成支援ツール
 
-[色合わせ無視(マスク)](features/color-fine-tuning.md#色合わせ無視マスク)と[メッシュカット設定](features/mesh-merge.md#メッシュカット設定)の［マスクを作成］、メッシュ統合がONのときの［マスクを編集する］で使います。
+[色合わせ無視(マスク)](features/color-fine-tuning.md#色合わせ無視マスク)と[メッシュカット設定](features/mesh-merge.md#メッシュカット設定)の［マスクを作成］、マテリアル統合がONのときの［マスクを編集する］で使います。
 
 | 入っているもの | 使えるか |
 |---|---|
@@ -35,8 +39,8 @@ sidebar_position: 5
 
 | キメラヘアマスターの髪 | Tocoloの色変え |
 |---|---|
-| メッシュ統合がOFF | キメラヘアマスターで合わせた色の上に、Tocoloの色変えが反映されます |
-| メッシュ統合がON | 反映されません（Tocoloに案内が表示されます） |
+| マテリアル統合がOFF | キメラヘアマスターで合わせた色の上に、Tocoloの色変えが反映されます |
+| マテリアル統合がON | 反映されません（Tocoloに案内が表示されます） |
 
 キメラヘアマスターの髪のテクスチャは、Tocoloからは出力できません。
 
