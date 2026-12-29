@@ -1,7 +1,7 @@
 ---
 title: メッシュ変形（単体で使う）
 description: キメラヘアマスターを使っていない髪や小物の形を、メッシュ変形と同じ操作で直す方法です。
-sidebar_position: 11
+sidebar_position: 12
 ---
 
 # メッシュ変形（単体で使う）

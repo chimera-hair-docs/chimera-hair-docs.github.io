@@ -1,7 +1,7 @@
 ---
 title: テクスチャ設定
 description: キメラヘアマスターが作るテクスチャの画質・容量の設定と、マットキャップ・発光などのマスクの作り直しです。
-sidebar_position: 9
+sidebar_position: 3
 ---
 
 # テクスチャ設定

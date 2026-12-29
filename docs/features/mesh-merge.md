@@ -1,7 +1,7 @@
 ---
 title: マテリアル統合
 description: 髪のマテリアルとテクスチャを1つにまとめる機能です。ON/OFFの違い、メッシュの結合、UV配置、メッシュカット、メッシュ設定をまとめています。
-sidebar_position: 8
+sidebar_position: 2
 ---
 
 # マテリアル統合

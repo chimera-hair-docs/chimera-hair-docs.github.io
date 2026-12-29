@@ -1,7 +1,7 @@
 ---
 title: マテリアル設定
 description: 組み合わせた髪の質感（光沢・影・輪郭線など）を、基準マテリアルの設定にそろえる機能です。
-sidebar_position: 7
+sidebar_position: 14
 ---
 
 # マテリアル設定

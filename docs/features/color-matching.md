@@ -1,7 +1,7 @@
 ---
 title: 色合わせ
 description: 髪ごとにばらばらな色を、選んだ色や、お手本にした髪の色にそろえる機能です。
-sidebar_position: 2
+sidebar_position: 4
 ---
 
 # 色合わせ
