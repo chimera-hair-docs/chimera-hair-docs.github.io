@@ -1,7 +1,6 @@
 ---
 title: エクスポート
 description: キメラヘアマスターの結果を、元の髪に反映したり、別のPrefabとして出力したりする方法です。
-sidebar_position: 13
 ---
 
 # エクスポート

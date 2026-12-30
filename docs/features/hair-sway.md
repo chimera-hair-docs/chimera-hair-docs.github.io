@@ -1,7 +1,6 @@
 ---
 title: 髪の揺れ方
 description: 髪のPhysBoneの揺れ方を、見本から選んだりスライダーで調整したりする機能です。
-sidebar_position: 9
 ---
 
 # 髪の揺れ方

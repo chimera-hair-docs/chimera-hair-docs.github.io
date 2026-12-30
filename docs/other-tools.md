@@ -1,7 +1,6 @@
 ---
 title: ほかのツールと使う
 description: Modular Avatar・Avatar Optimizer・マスク作成支援ツール・Tocoloと一緒に使うときの手順と注意点をまとめています。
-sidebar_position: 5
 ---
 
 # ほかのツールと使う
@@ -22,7 +21,7 @@ sidebar_position: 5
 
 ## 髪の一部を消す・マテリアルを替えるとき
 
-マテリアル統合がONのとき、対象の髪の一部を消すには、Modular AvatarやAvatar Optimizerではなく、[メッシュカット設定](features/mesh-merge.md#メッシュカット設定)を使ってください。FakeShadowの影も一緒に消えます。
+マテリアル統合がONのとき、対象の髪の一部を消すには、Modular AvatarやAvatar Optimizerではなく、[メッシュカット設定](features/mesh-cut.md)を使ってください。FakeShadowの影も一緒に消えます。
 
 メッシュカット設定は、マテリアル統合がOFFのときは使えません。
 
@@ -37,7 +36,7 @@ sidebar_position: 5
 
 ## マスク作成支援ツール
 
-[色合わせ無視(マスク)](features/color-fine-tuning.md#色合わせ無視マスク)と[メッシュカット設定](features/mesh-merge.md#メッシュカット設定)の［マスクを作成］、マテリアル統合がONのときの［マスクを編集する］で使います。
+[色合わせ無視(マスク)](features/color-fine-tuning.md#色合わせ無視マスク)と[メッシュカット設定](features/mesh-cut.md)の［マスクを作成］、マテリアル統合がONのときの［マスクを編集する］で使います。
 
 | 入っているもの | 使えるか |
 |---|---|

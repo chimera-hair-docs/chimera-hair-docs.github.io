@@ -1,7 +1,6 @@
 ---
 title: キメラヘアマスターとは
 description: キメラヘアマスターでできることと、インストールの方法を紹介します。
-sidebar_position: 1
 slug: /
 ---
 

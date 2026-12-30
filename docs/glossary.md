@@ -1,7 +1,6 @@
 ---
 title: 用語集
 description: この説明書とキメラヘアマスターの画面に出てくる言葉の意味です。
-sidebar_position: 6
 ---
 
 # 用語集

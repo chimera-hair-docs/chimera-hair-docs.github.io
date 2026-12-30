@@ -15,7 +15,6 @@ const body = olderStart < 0
   : `${changelog.slice(0, olderStart).trim()}\n\n${oldestShown}より前の変更は省略しています。`;
 const page = `---
 title: 更新履歴
-sidebar_position: 7
 slug: /changelog
 ---
 

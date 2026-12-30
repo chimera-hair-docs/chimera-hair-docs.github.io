@@ -57,3 +57,31 @@
   width: 100%;
   height: auto;
 }
+
+/* 目次の項目の左に、Inspectorと同じ絵を付ける（付ける項目は sidebars.js で決める） */
+.menu-icon > .menu__link::before {
+  content: '';
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  background: center / contain no-repeat;
+}
+.menu-icon--shading-unify > .menu__link::before {
+  background-image: url('/img/icons/shading-unify.png');
+}
+.menu-icon--fake-shadow > .menu__link::before {
+  background-image: url('/img/icons/fake-shadow.png');
+}
+.menu-icon--mesh-cut > .menu__link::before {
+  background-image: url('/img/icons/mesh-cut.png');
+}
+.menu-icon--see-through-eyes > .menu__link::before {
+  background-image: url('/img/icons/see-through-eyes.png');
+}
+.menu-icon--hair-sway > .menu__link::before {
+  background-image: url('/img/icons/hair-sway.png');
+}
+.menu-icon--hair-overlap > .menu__link::before {
+  background-image: url('/img/icons/hair-overlap.png');
+}

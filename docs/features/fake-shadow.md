@@ -1,7 +1,6 @@
 ---
 title: FakeShadow
 description: 髪が顔に落とす影を足す機能です。顔のマテリアルの選び方と、影の色・向きの設定をまとめています。
-sidebar_position: 7
 ---
 
 # FakeShadow

@@ -1,7 +1,6 @@
 ---
 title: 目の透け
 description: 前髪に隠れた目・まつ毛・眉を、髪の上に透けて見せる機能です。
-sidebar_position: 8
 ---
 
 # 目の透け
