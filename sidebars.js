@@ -53,7 +53,7 @@ const sidebars = {
         group('色合わせ', ['color-matching', 'color-fine-tuning', 'checks']),
         group('形と影', ['shading-unify', 'fake-shadow', 'mesh-cut', 'see-through-eyes', 'hair-sway', 'hair-overlap']),
         group('変形', ['mesh-deformation', 'strand-editing']),
-        group('タブの外', ['export', 'material-settings', 'deform-standalone']),
+        group('タブの外', ['export', 'material-settings', 'deform-standalone', 'mesh-delete-standalone']),
       ],
     },
     'other-tools',
