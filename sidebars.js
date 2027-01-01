@@ -59,6 +59,7 @@ const sidebars = {
     'other-tools',
     'glossary',
     'changelog',
+    'terms',
   ],
 };
 

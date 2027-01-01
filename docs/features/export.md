@@ -89,6 +89,8 @@ description: キメラヘアマスターの結果を、元の髪に反映した�
 
 作ったPrefabは、アバターの直下に置かれます。
 
+「対象Renderer」にEditorOnlyの髪があると、出力の前に確認が表示されます。出力したPrefabではEditorOnlyが外れて、アップロードされるためです。入れたくない髪は、先に「対象Renderer」から外してください。
+
 :::info
 - マテリアル統合はされません。髪は1つずつのまま出力されます。
 - 出力した髪をアバターに追従させるには、Modular Avatarが必要です。Modular Avatarが入っていれば、Prefabに「MA Merge Armature」が自動で付きます。Armatureの下がHeadだけの髪は、アバターの頭に付きます。自分で付けたModular Avatarの設定があるときは、そちらを使います。Modular Avatarが入っていないと警告が出るので、Prefabの中のArmatureを自分でアバターに合わせてください。
