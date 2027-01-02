@@ -52,7 +52,7 @@ description: Modular Avatar・Avatar Optimizer・ふんわり影シェーダー�
 
 次の画面でマスクを塗るときに使います。
 
-- [色を変えない範囲を指定](features/color-fine-tuning.md#色合わせ無視マスク)、[メッシュカット設定](features/mesh-cut.md)、[ねこみみなじませ](features/color-fine-tuning.md#ねこみみなじませ)、単体の[メッシュ削除](features/mesh-delete-standalone.md)の［マスクを作成］［続きから塗る］
+- [色を変えない範囲を指定](features/color-fine-tuning.md#色合わせ無視マスク)、[メッシュカット設定](features/mesh-cut.md)、[ねこみみなじませ](features/color-fine-tuning.md#ねこみみなじませ)、単体の[メッシュ削除](features/mesh-delete-standalone.md)と[ねこみみなじませ](features/ear-blend-standalone.md)の［マスクを作成］［続きから塗る］
 - マテリアル統合がONのときの［マスクを編集する］
 
 | 入っているもの | 使えるか |
